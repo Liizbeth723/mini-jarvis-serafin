@@ -1,0 +1,25 @@
+# Credenciales / configuracion local
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Audio temporal generado en tiempo de ejecucion
+*.wav
+audio_tmp/
+
+# Modelos descargados localmente (Whisper, cache de HuggingFace, etc.)
+models/
+.cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
